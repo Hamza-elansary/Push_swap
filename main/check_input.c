@@ -6,7 +6,7 @@
 /*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/19 15:40:27 by hael-ans          #+#    #+#             */
-/*   Updated: 2026/11/28 19:11:19 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/11/28 20:28:50 by hael-ans         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "push_swap.h"
@@ -36,30 +36,13 @@ int check_flags(char **str, int *bench)
 	}
 	if (count > 1)
 		return 0;
-	return res;
+	return (res);
 }
-int	check_input(int argc, char **str, lst_node **stack_a, lst_node **stack_b)
+int	check_input(int argc, char **str, lst_node **stack_a, int *flag_bench)
 {
-	int	res;
-	int ops_bench;
-	
-	ops_bench = 0;
 	if (ft_strtrim(argc,  str, stack_a) == 0)
 		return 0;
 	if (check_duplicate(*stack_a) == 0)
 		return 0;
-	res = check_flags(str, &ops_bench);
-	if (res == 0)
-		return (0);
-	if (res == 1)
-		selection(stack_a,stack_b);
-	else if (res == 2)
-		ft_printf("%s\n","medium OK");
-	else if (res == 4)
-		ft_printf ("%s\n","complex OK");
-	else if (res == 8)
-		ft_printf("adaptive OK\n");
-	if (ops_bench == 16)
-		bench(*stack_a, res);
-	return 1;
+	return (check_flags(str, flag_bench));
 }

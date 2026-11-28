@@ -6,7 +6,7 @@
 /*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 12:17:50 by hael-ans          #+#    #+#             */
-/*   Updated: 2026/11/24 12:19:17 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/11/28 23:30:12 by hael-ans         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "../main/push_swap.h"
@@ -46,20 +46,11 @@ int	ft_strtrim(int argc, char **string, lst_node **stack_a)
 {
 	int	start;
 	int	end;
-	int	i;
-
 	start = get_start(argc, string);
 	end = get_end(start, argc, string);
 	if (start > end)
 		return (0);
-	i = start;
-	while (i <= end)
-	{
-		if (!((string[i][0] >= '0' && string[i][0] <= '9')
-			|| string[i][0] == '-' || string[i][0] == '+'))
-			return (0);
-		i++;
-	}
+
 	if (ft_split(end - start + 1, &string[start], stack_a) == 0)
 		return (0);
 	return (1);

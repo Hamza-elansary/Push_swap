@@ -6,7 +6,7 @@
 /*   By: login1 <login1@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/07 12:00:00 by login1            #+#    #+#             */
-/*   Updated: 2026/11/27 18:02:37 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/11/28 20:27:43 by hael-ans         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,7 +50,7 @@ void            print_stack(lst_node *lst, lst_node *b);
 void            push_stack(lst_node **stack, lst_node **add,char *name);
 void            swap_stack(lst_node **lst,char *name);
 int				str_len(char *name);
-int				check_input(int argc, char **str,lst_node **stack_a, lst_node **stack_b);
+int				check_input(int argc, char **str,lst_node **stack_a, int *flag_bench);
 int				ft_split(int argc, char **str, lst_node **stack_a);
 char			*ft_join(char *str);
 int				ft_len(char *str);

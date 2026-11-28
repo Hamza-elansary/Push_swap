@@ -6,7 +6,7 @@
 /*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/19 13:37:29 by hael-ans          #+#    #+#             */
-/*   Updated: 2026/11/24 16:51:13 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/11/28 23:29:39 by hael-ans         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "../main/push_swap.h"
@@ -65,7 +65,7 @@ int	ft_split(int argc ,char **str, lst_node **stack_a)
 {
 	int		(i), (j), (b);
 	i = 0;
-	if (!str ||!(*str))
+	if (!str || !(*str))
 		return (0);
 	while (str[i] && i < argc)
 	{ 
