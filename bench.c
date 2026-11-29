@@ -6,7 +6,7 @@
 /*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 17:29:02 by hael-ans          #+#    #+#             */
-/*   Updated: 2026/11/27 18:16:47 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/11/29 00:13:08 by hael-ans         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "main/push_swap.h"
@@ -49,11 +49,11 @@ int bench(lst_node *stack_a, int flags)
 		i = 2;
 	else
 		i = 3;
-	ft_printf("[bench] disorder  :\t%d\n",14);
-	ft_printf("[bench] strategy  :\t%s / %s\n",flag[i], strategy[0]);
-	ft_printf("[bench] total_ops :\t%d\n",ops[11]);
-	ft_printf("[bench] sa : %d sb : %d ss : %d pa : %d pb : %d\n",ops[0], ops[1], ops[2], ops[3], ops[4]);
-	ft_printf("[bensh] ra : %d rb : %d rr : %d rra : %d rrb : %d rrr : %d\n",ops[5], ops[6], ops[7], ops[8], ops[9], ops[10]);
+	ft_printf(2, "[bench] disorder  :\t%d\n",14);
+	ft_printf(2, "[bench] strategy  :\t%s / %s\n",flag[i], strategy[0]);
+	ft_printf(2, "[bench] total_ops :\t%d\n",ops[11]);
+	ft_printf(2, "[bench] sa : %d sb : %d ss : %d pa : %d pb : %d\n",ops[0], ops[1], ops[2], ops[3], ops[4]);
+	ft_printf(2, "[bensh] ra : %d rb : %d rr : %d rra : %d rrb : %d rrr : %d\n",ops[5], ops[6], ops[7], ops[8], ops[9], ops[10]);
 
 	return 1;
 }

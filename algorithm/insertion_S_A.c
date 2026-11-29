@@ -6,7 +6,7 @@
 /*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 15:07:20 by hael-ans          #+#    #+#             */
-/*   Updated: 2026/11/27 17:59:10 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/11/28 23:42:49 by hael-ans         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "../main/push_swap.h"
@@ -60,7 +60,7 @@ int selection(lst_node **stack_a, lst_node **stack_b)
 	int			size_S;
 	int			circle;
 
-	while (size_stack(*stack_a) > 1)
+	while (size_stack(*stack_a) > 1 && disorder(*stack_a) != 0)
 	{
 		size_S = size_stack(*stack_a);
 		min = mini(*stack_a);

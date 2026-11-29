@@ -6,7 +6,7 @@
 /*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/19 15:00:13 by hael-ans          #+#    #+#             */
-/*   Updated: 2026/11/27 13:27:32 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/11/29 00:08:38 by hael-ans         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "../main/push_swap.h"
@@ -28,6 +28,6 @@ void	r_r_stack(lst_node **lst, char *name)
 		save_node->operation[9]++;
 	add_front_stack(lst, save_node);
 	tmp->next = NULL;
-	ft_printf("%s\n", name);
+	ft_printf(1, "%s\n", name);
 }
 

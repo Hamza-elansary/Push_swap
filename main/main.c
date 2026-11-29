@@ -6,7 +6,7 @@
 /*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 16:18:29 by hael-ans          #+#    #+#             */
-/*   Updated: 2026/11/24 17:34:28 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/11/29 00:08:06 by hael-ans         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "push_swap.h"
@@ -17,7 +17,7 @@ int main (int argc, char **argv)
 		return (0);
 	if(push_swap(argc, argv) == 0)
 	{
-		write(2, "error", 6);
+		ft_printf(2,"error");
 		return (1);
 	}
 	return (0);

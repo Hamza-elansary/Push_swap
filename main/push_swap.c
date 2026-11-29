@@ -6,7 +6,7 @@
 /*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/19 15:38:45 by hael-ans          #+#    #+#             */
-/*   Updated: 2026/11/28 20:30:44 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/11/29 00:11:37 by hael-ans         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "push_swap.h"
@@ -18,11 +18,11 @@ int get_flags(int *ops_bench, int flags, lst_node **stack_a, lst_node **stack_b)
 	if (flags == 1)
 		error = selection(stack_a, stack_b);
 	else if (flags == 2)
-		error = ft_printf("medium : OK\n");
+		error = ft_printf(1, "medium : OK\n");
 	else if (flags == 4)
-		error = ft_printf("complex : OK\n");
+		error = ft_printf(1, "complex : OK\n");
 	else if (flags == 8)
-		error = ft_printf("adaptive : OK\n");
+		error = ft_printf(1, "adaptive : OK\n");
 	if (error == 0)
 		return (0);
 	if (*ops_bench == 16)
