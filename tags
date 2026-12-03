@@ -1,0 +1,116 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_OUTPUT_EXCMD	mixed	/number, pattern, mixed, or combineV2/
+!_TAG_OUTPUT_FILESEP	slash	/slash or backslash/
+!_TAG_OUTPUT_MODE	u-ctags	/u-ctags or e-ctags/
+!_TAG_PATTERN_LENGTH_LIMIT	96	/0 for no limit/
+!_TAG_PROC_CWD	/media/hael-ans/FEFE-B221/hael-ans/Desktop/project/github/push_swap_anas/	//
+!_TAG_PROGRAM_AUTHOR	Universal Ctags Team	//
+!_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
+!_TAG_PROGRAM_URL	https://ctags.io/	/official site/
+!_TAG_PROGRAM_VERSION	5.9.0	//
+add_arg	parsing/parse_input.c	/^static int	add_arg(t_list *stack_a, const char *arg)$/;"	f	typeref:typename:int	file:
+assign_index	algorithms/cost.c	/^void	assign_index(t_list *a, t_list *b)$/;"	f	typeref:typename:void
+assign_rank	algorithms/medium.c	/^static void	assign_rank(t_list *a)$/;"	f	typeref:typename:void	file:
+calculate_cost	algorithms/cost.c	/^void	calculate_cost(t_list *a, t_list *b)$/;"	f	typeref:typename:void
+calculate_cost_b	algorithms/cost.c	/^void	calculate_cost_b(t_list *a, t_list *b)$/;"	f	typeref:typename:void
+check	utils/ft_atoi.c	/^int	check(const char *str)$/;"	f	typeref:typename:int
+complex	algorithms/turk.c	/^void	complex(t_list *a, t_list *b, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+compute_disorder	algorithms/select.c	/^static float	compute_disorder(t_list *a)$/;"	f	typeref:typename:float	file:
+count_words	utils/ft_split.c	/^static int	count_words(char const *s, char c)$/;"	f	typeref:typename:int	file:
+do_swap	bonus/checker.c	/^static void	do_swap(t_list *l)$/;"	f	typeref:typename:void	file:
+exec_cmd	bonus/checker.c	/^static int	exec_cmd(char *line, t_list *a, t_list *b)$/;"	f	typeref:typename:int	file:
+execute_moves	algorithms/moves.c	/^void	execute_moves(t_list *a, t_list *b, t_node *cheapest,$/;"	f	typeref:typename:void
+execute_moves_b	algorithms/moves.c	/^void	execute_moves_b(t_list *a, t_list *b, t_node *cheapest,$/;"	f	typeref:typename:void
+execute_rotations	algorithms/moves.c	/^void	execute_rotations(t_list *a, t_list *b, t_node *cheapest,$/;"	f	typeref:typename:void
+extract_line	bonus/get_next_line.c	/^static char	*extract_line(char *stash)$/;"	f	typeref:typename:char *	file:
+fill	utils/ft_split.c	/^static int	fill(char **v, const char *s, char c, int words)$/;"	f	typeref:typename:int	file:
+final_rotate	algorithms/turk.c	/^void	final_rotate(t_list *a, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+find_cheapest	algorithms/targets.c	/^t_node	*find_cheapest(t_list *list)$/;"	f	typeref:typename:t_node *
+find_max_node	algorithms/algo_utils.c	/^t_node	*find_max_node(t_list *a)$/;"	f	typeref:typename:t_node *
+find_min_node	algorithms/algo_utils.c	/^t_node	*find_min_node(t_list *a)$/;"	f	typeref:typename:t_node *
+find_next_bigger	algorithms/targets.c	/^t_node	*find_next_bigger(t_list *a, int num)$/;"	f	typeref:typename:t_node *
+find_next_smaller	algorithms/targets.c	/^t_node	*find_next_smaller(t_list *b, int num)$/;"	f	typeref:typename:t_node *
+find_target	algorithms/targets.c	/^void	find_target(t_list *a, t_list *b)$/;"	f	typeref:typename:void
+find_target_b_to_a	algorithms/targets.c	/^void	find_target_b_to_a(t_list *b, t_list *a)$/;"	f	typeref:typename:void
+flag_index	parsing/parse_input.c	/^static int	flag_index(const char *str)$/;"	f	typeref:typename:int	file:
+free_both	bonus/get_next_line.c	/^static char	*free_both(char *s1, char *s2)$/;"	f	typeref:typename:char *	file:
+ft_abs	utils/ft_math.c	/^int	ft_abs(int n)$/;"	f	typeref:typename:int
+ft_atoi	utils/ft_atoi.c	/^int	ft_atoi(const char *str, t_list *stack_a)$/;"	f	typeref:typename:int
+ft_bzero	utils/ft_str.c	/^void	ft_bzero(void *s, size_t n)$/;"	f	typeref:typename:void
+ft_check_format	ft_printf/ft_printf.c	/^static int	ft_check_format(int fd, const char *str, va_list args, int *len)$/;"	f	typeref:typename:int	file:
+ft_free_split	utils/ft_split.c	/^void	ft_free_split(char **v)$/;"	f	typeref:typename:void
+ft_len_hex	ft_printf/ft_len_hex.c	/^unsigned long long	ft_len_hex(unsigned long long hex)$/;"	f	typeref:typename:unsigned long long
+ft_len_int	ft_printf/ft_len_int.c	/^unsigned int	ft_len_int(unsigned int nbr)$/;"	f	typeref:typename:unsigned int
+ft_lstadd_back	utils/ft_lst.c	/^void	ft_lstadd_back(t_list *list, t_node *node)$/;"	f	typeref:typename:void
+ft_lstclear	utils/ft_lst.c	/^void	ft_lstclear(t_list *list)$/;"	f	typeref:typename:void
+ft_lstnew	utils/ft_lst.c	/^t_node	*ft_lstnew(int num)$/;"	f	typeref:typename:t_node *
+ft_max	utils/ft_math.c	/^int	ft_max(int a, int b)$/;"	f	typeref:typename:int
+ft_min	utils/ft_math.c	/^int	ft_min(int a, int b)$/;"	f	typeref:typename:int
+ft_parsing	ft_printf/ft_parsing.c	/^int	ft_parsing(int fd, int format, va_list args)$/;"	f	typeref:typename:int
+ft_printf	ft_printf/ft_printf.c	/^int	ft_printf(int fd, const char *str, ...)$/;"	f	typeref:typename:int
+ft_putchar	ft_printf/ft_putchar.c	/^int	ft_putchar(int fd, int c)$/;"	f	typeref:typename:int
+ft_puthex	ft_printf/ft_puthex_lo.c	/^int	ft_puthex(int fd, unsigned long nb)$/;"	f	typeref:typename:int
+ft_puthexx	ft_printf/ft_puthex_up.c	/^int	ft_puthexx(int fd, unsigned long nb)$/;"	f	typeref:typename:int
+ft_putnbr	ft_printf/ft_putnbr.c	/^int	ft_putnbr(int fd, long nb)$/;"	f	typeref:typename:int
+ft_putnbr_fd	utils/ft_put.c	/^void	ft_putnbr_fd(int fd, int n)$/;"	f	typeref:typename:void
+ft_putpoint	ft_printf/ft_putpoint.c	/^int	ft_putpoint(int fd, void *nb)$/;"	f	typeref:typename:int
+ft_putstr	ft_printf/ft_putstr.c	/^int	ft_putstr(int fd, char *str)$/;"	f	typeref:typename:int
+ft_putstr_fd	utils/ft_put.c	/^void	ft_putstr_fd(int fd, const char *s)$/;"	f	typeref:typename:void
+ft_putunsigned	ft_printf/ft_putunsigned.c	/^int	ft_putunsigned(int fd, unsigned int nbr)$/;"	f	typeref:typename:int
+ft_split	utils/ft_split.c	/^char	**ft_split(const char *s, char c)$/;"	f	typeref:typename:char **
+ft_strcmp	utils/ft_str.c	/^int	ft_strcmp(const char *s1, const char *s2)$/;"	f	typeref:typename:int
+ft_strlcpy	utils/ft_str.c	/^size_t	ft_strlcpy(char *dst, const char *src, size_t size)$/;"	f	typeref:typename:size_t
+ft_strlen	utils/ft_str.c	/^size_t	ft_strlen(const char *str)$/;"	f	typeref:typename:size_t
+ft_substr	utils/ft_str.c	/^char	*ft_substr(const char *s, unsigned int start, size_t len)$/;"	f	typeref:typename:char *
+get_next_line	bonus/get_next_line.c	/^char	*get_next_line(int fd)$/;"	f	typeref:typename:char *
+get_stack_size	utils/stack_utils.c	/^int	get_stack_size(t_list *a)$/;"	f	typeref:typename:int
+gnl_memcpy	bonus/get_next_line_utils.c	/^void	*gnl_memcpy(void *dst, const void *src, size_t n)$/;"	f	typeref:typename:void *
+gnl_strchr	bonus/get_next_line_utils.c	/^char	*gnl_strchr(const char *str, int c)$/;"	f	typeref:typename:char *
+gnl_strjoin	bonus/get_next_line_utils.c	/^char	*gnl_strjoin(const char *s1, const char *s2)$/;"	f	typeref:typename:char *
+gnl_strlen	bonus/get_next_line_utils.c	/^size_t	gnl_strlen(const char *str)$/;"	f	typeref:typename:size_t
+gnl_substr	bonus/get_next_line_utils.c	/^char	*gnl_substr(const char *s, unsigned int start, size_t len)$/;"	f	typeref:typename:char *
+has_flags	bonus/checker.c	/^static int	has_flags(int flags[BENCH_IDX + 1])$/;"	f	typeref:typename:int	file:
+is_sorted	algorithms/algo_utils.c	/^int	is_sorted(t_list *a)$/;"	f	typeref:typename:int
+is_sorted	bonus/checker.c	/^int	is_sorted(t_list *a)$/;"	f	typeref:typename:int
+main	bonus/checker.c	/^int	main(int ac, char **av)$/;"	f	typeref:typename:int
+main	main.c	/^int	main(int argc, char **argv)$/;"	f	typeref:typename:int
+medium	algorithms/medium.c	/^void	medium(t_list *a, t_list *b, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+op_name	algorithms/bench.c	/^static const char	*op_name(int op)$/;"	f	typeref:typename:const char *	file:
+parse_flag	parsing/parse_input.c	/^static int	parse_flag(const char *str, int flags[BENCH_IDX + 1])$/;"	f	typeref:typename:int	file:
+parse_input	parsing/parse_input.c	/^int	parse_input(int argc, char **argv, t_list *stack_a, int flags[BENCH_IDX + 1])$/;"	f	typeref:typename:int
+pick_strategy	algorithms/select.c	/^int	pick_strategy(int flags[BENCH_IDX + 1], float disorder)$/;"	f	typeref:typename:int
+print_algorithm	algorithms/select.c	/^void	print_algorithm(t_list *a, t_list *b, int flags[BENCH_IDX + 1])$/;"	f	typeref:typename:void
+print_bench	algorithms/bench.c	/^void	print_bench(int flags[BENCH_IDX + 1], float disorder,$/;"	f	typeref:typename:void
+push_pa	operations/push_ops.c	/^void	push_pa(t_list *stack_b, t_list *stack_a, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+push_pb	operations/push_ops.c	/^void	push_pb(t_list *stack_b, t_list *stack_a, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+push_window	algorithms/medium.c	/^static void	push_window(t_list *a, t_list *b, int window, size_t ops[RRR + 1])$/;"	f	typeref:typename:void	file:
+put_counts	algorithms/bench.c	/^static void	put_counts(size_t ops[RRR + 1], int from, int to)$/;"	f	typeref:typename:void	file:
+put_pct	algorithms/bench.c	/^static void	put_pct(float disorder)$/;"	f	typeref:typename:void	file:
+put_strategy	algorithms/bench.c	/^static void	put_strategy(int flags[BENCH_IDX + 1], float disorder)$/;"	f	typeref:typename:void	file:
+read_to_stash	bonus/get_next_line.c	/^static char	*read_to_stash(int fd, char *stash)$/;"	f	typeref:typename:char *	file:
+rotate_num	algorithms/algo_utils.c	/^void	rotate_num(int count, t_list *stack, char which, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+rotate_ra	operations/rotate_ops.c	/^void	rotate_ra(t_list *stack_a, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+rotate_rb	operations/rotate_ops.c	/^void	rotate_rb(t_list *stack_b, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+rotate_rr	operations/rotate_ops.c	/^void	rotate_rr(t_list *stack_a, t_list *stack_b, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+rotate_rra	operations/reverse_ops.c	/^void	rotate_rra(t_list *stack_a, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+rotate_rrb	operations/reverse_ops.c	/^void	rotate_rrb(t_list *stack_b, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+rotate_rrr	operations/reverse_ops.c	/^void	rotate_rrr(t_list *stack_a, t_list *stack_b, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+rotation_cost	algorithms/algo_utils.c	/^int	rotation_cost(int pos, int size)$/;"	f	typeref:typename:int
+run_checker	bonus/checker.c	/^static int	run_checker(t_list *a, t_list *b)$/;"	f	typeref:typename:int	file:
+set_positions	algorithms/cost.c	/^static void	set_positions(t_list *lst)$/;"	f	typeref:typename:void	file:
+simple	algorithms/simple.c	/^void	simple(t_list *a, t_list *b, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+sort_a_to_b	algorithms/turk.c	/^void	sort_a_to_b(t_list *a, t_list *b, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+sort_b_to_a	algorithms/turk.c	/^void	sort_b_to_a(t_list *a, t_list *b, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+sort_three	algorithms/turk.c	/^void	sort_three(t_list *a, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+sqrt_int	algorithms/medium.c	/^static int	sqrt_int(int n)$/;"	f	typeref:typename:int	file:
+stack_pop	utils/stack_utils.c	/^t_node	*stack_pop(t_list *l)$/;"	f	typeref:typename:t_node *
+stack_push	utils/stack_utils.c	/^void	stack_push(t_list *l, t_node *n)$/;"	f	typeref:typename:void
+stack_rotate	utils/stack_utils.c	/^void	stack_rotate(t_list *l)$/;"	f	typeref:typename:void
+stack_rrotate	utils/stack_utils.c	/^void	stack_rrotate(t_list *l)$/;"	f	typeref:typename:void
+swap_sa	operations/swap_ops.c	/^void	swap_sa(t_node *a, t_node *b, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+swap_sb	operations/swap_ops.c	/^void	swap_sb(t_node *a, t_node *b, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+swap_ss	operations/swap_ops.c	/^void	swap_ss(t_list *stack_a, t_list *stack_b, size_t ops[RRR + 1])$/;"	f	typeref:typename:void
+swap_values	operations/swap_ops.c	/^static void	swap_values(t_node *a, t_node *b)$/;"	f	typeref:typename:void	file:
+total_of	algorithms/cost.c	/^static int	total_of(int ca, int cb)$/;"	f	typeref:typename:int	file:
+trim_stash	bonus/get_next_line.c	/^static char	*trim_stash(char *stash)$/;"	f	typeref:typename:char *	file:

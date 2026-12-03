@@ -1,18 +1,34 @@
-NAME	= push_swap
-CC	= cc
-NAMEP   = push_swap	
-CFLAGS	= -Wall -Wextra -Werror -g3 -fsanitize=address -fno-omit-frame-pointer
-PRINTF = ft_printf/libftprintf.a
+NAME        = push_swap
+BONUS_NAME  = checker
 
-SRCS	= main/main.c main/push_swap.c main/check_input.c\
-	  operation_node/add_back_stack.c operation_node/add_front_stack.c operation_node/update_index.c operation_node/last_stack.c operation_node/new_node_in_stack.c operation_node/print_stack.c operation_node/size_stack.c operation_node/free_stack.c operation_node/check_duplicate.c\
-	  operation/push_stack.c operation/r_r_stack.c operation/r_stack.c operation/swap_stack.c\
-	  parsing/ft_atoi.c  parsing/ft_comp.c  parsing/ft_split.c parsing/ft_strtrim.c\
-	  algorithm/insertion_S_A.c algorithm/operation_algorithm/minimum.c\
-	  disorder.c bench.c
-	  
+CC          = cc
+CFLAGS      = -Wall -Wextra -Werror -g3 -fsanitize=address -fno-omit-frame-pointer
 
-OBJS	= $(SRCS:.c=.o)
+PRINTF_DIR  = ft_printf
+PRINTF      = $(PRINTF_DIR)/libftprintf.a
+
+COMMON_SRCS = parsing/parse_input.c \
+              utils/ft_str.c utils/ft_split.c utils/ft_atoi.c \
+              utils/ft_put.c utils/ft_math.c utils/ft_lst.c \
+              utils/stack_utils.c utils/check_duplicate.c
+
+ALGO_SRCS   = main.c \
+              algorithms/algo_utils.c algorithms/cost.c \
+              algorithms/targets.c algorithms/moves.c \
+              algorithms/turk.c algorithms/simple.c \
+              algorithms/medium.c algorithms/select.c \
+              algorithms/bench.c \
+              operations/swap_ops.c operations/push_ops.c \
+              operations/rotate_ops.c operations/reverse_ops.c
+
+BONUS_SRCS  = bonus/checker.c \
+              bonus/get_next_line.c \
+              bonus/get_next_line_utils.c \
+              $(COMMON_SRCS)
+
+SRCS        = $(ALGO_SRCS) $(COMMON_SRCS)
+OBJS        = $(SRCS:.c=.o)
+BONUS_OBJS  = $(BONUS_SRCS:.c=.o)
 
 all: $(NAME)
 
@@ -20,18 +36,25 @@ $(NAME): $(OBJS) $(PRINTF)
 	$(CC) $(CFLAGS) $(OBJS) $(PRINTF) -o $(NAME)
 
 $(PRINTF):
-	$(MAKE) -C ft_printf
+	$(MAKE) -C $(PRINTF_DIR)
 
-%.o: %.c main/push_swap.h
+bonus: $(BONUS_NAME)
+
+$(BONUS_NAME): $(BONUS_OBJS) $(PRINTF)
+	$(CC) $(CFLAGS) $(BONUS_OBJS) $(PRINTF) -o $(BONUS_NAME)
+
+%.o: %.c push_swap.h
 	$(CC) $(CFLAGS) -c $< -o $@
+
 clean:
-	rm -f $(OBJS)
-	$(MAKE) -C ft_printf clean
+	rm -f $(OBJS) $(BONUS_OBJS)
+	$(MAKE) -C $(PRINTF_DIR) clean
 
 fclean: clean
-	rm -f $(NAME)
-	$(MAKE) -C ft_printf fclean
+	rm -f $(NAME) $(BONUS_NAME)
+	$(MAKE) -C $(PRINTF_DIR) fclean
 
 re: fclean all
 
-.PHONY: all clean fclean re
+.PHONY: all bonus clean fclean re
+
