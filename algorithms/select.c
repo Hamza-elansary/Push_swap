@@ -6,7 +6,7 @@
 /*   By: login1 <login1@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/07 12:00:00 by login1            #+#    #+#             */
-/*   Updated: 2026/12/03 13:39:40 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/12/04 17:39:47 by anarbia          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -54,7 +54,8 @@ int	pick_strategy(int flags[BENCH_IDX + 1], float disorder)
 	return (COMPLEX_IDX);
 }
 
-void	print_algorithm(t_list *stack_a, t_list *stack_b, int flags[BENCH_IDX + 1])
+void	print_algorithm(t_list *stack_a, t_list *stack_b,
+		int flags[BENCH_IDX + 1])
 {
 	size_t	ops[RRR + 1];
 	float	disorder;

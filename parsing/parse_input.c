@@ -6,7 +6,7 @@
 /*   By: login1 <login1@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/07 12:00:00 by login1            #+#    #+#             */
-/*   Updated: 2026/12/02 18:50:16 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/12/04 17:28:58 by anarbia          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "../push_swap.h"
@@ -77,7 +77,8 @@ static int	add_arg(t_list *stack_a, const char *arg)
 }
 
 /* ta dour 3la arguments kamlin min 1 tal (ac - 1) */
-int	parse_input(int argc, char **argv, t_list *stack_a, int flags[BENCH_IDX + 1])
+int	parse_input(int argc, char **argv, t_list *stack_a,
+		int flags[BENCH_IDX + 1])
 {
 	int	i;
 

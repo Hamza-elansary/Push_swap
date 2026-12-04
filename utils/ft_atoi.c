@@ -6,7 +6,7 @@
 /*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/19 09:50:55 by hael-ans          #+#    #+#             */
-/*   Updated: 2026/12/03 18:27:01 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/12/04 17:32:25 by anarbia          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "../push_swap.h"
@@ -81,4 +81,3 @@ int	ft_atoi(const char *str, t_list *stack_a)
 	ft_lstadd_back(stack_a, node);
 	return (0);
 }
-

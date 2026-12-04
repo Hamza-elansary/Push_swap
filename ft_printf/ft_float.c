@@ -6,13 +6,12 @@
 /*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 15:29:24 by hael-ans          #+#    #+#             */
-/*   Updated: 2026/12/04 09:37:43 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/12/04 17:38:21 by anarbia          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 #include "ft_printf.h"
 
-int ft_float(int fd, float number)
+int	ft_float(int fd, float number)
 {
 	int	scaled;
 	int	integer;
@@ -21,7 +20,6 @@ int ft_float(int fd, float number)
 	scaled = (int)(number * 100);
 	integer = scaled / 100;
 	fraction = scaled % 100;
-
 	ft_putnbr(fd, integer);
 	ft_putchar(fd, '.');
 	if (fraction < 10)

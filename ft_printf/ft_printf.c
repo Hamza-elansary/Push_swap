@@ -6,7 +6,7 @@
 /*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 22:58:50 by hael-ans          #+#    #+#             */
-/*   Updated: 2026/11/29 00:00:07 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/12/04 17:37:15 by anarbia          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "ft_printf.h"
@@ -38,7 +38,7 @@ int	ft_printf(int fd, const char *str, ...)
 			ret = ft_check_format(fd, &str[i], args, &len);
 		else
 		{
-			ret = ft_putchar(fd,str[i]);
+			ret = ft_putchar(fd, str[i]);
 			if (ret != -1)
 				len += ret;
 		}

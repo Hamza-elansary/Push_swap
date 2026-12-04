@@ -6,7 +6,7 @@
 /*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 09:32:42 by hael-ans          #+#    #+#             */
-/*   Updated: 2026/12/04 09:32:47 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/12/04 18:31:31 by anarbia          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -68,7 +68,8 @@ void	simple(t_list *stack_a, t_list *stack_b, size_t ops[RRR + 1]);
 void	medium(t_list *stack_a, t_list *stack_b, size_t ops[RRR + 1]);
 void	complex(t_list *stack_a, t_list *stack_b, size_t ops[RRR + 1]);
 int		pick_strategy(int flags[BENCH_IDX + 1], float disorder);
-void	print_algorithm(t_list *stack_a, t_list *stack_b, int flags[BENCH_IDX + 1]);
+void	print_algorithm(t_list *stack_a, t_list *stack_b,
+			int flags[BENCH_IDX + 1]);
 
 /* Algorithm helpers */
 int		get_stack_size(t_list *stack_a);
@@ -119,11 +120,12 @@ t_node	*ft_lstnew(int num);
 int		ft_abs(int n);
 int		ft_max(int a, int b);
 int		ft_min(int a, int b);
-int     check_duplicate(t_list *lst);
+int		check_duplicate(t_list *lst);
 
 /* Parsing */
 int		parse_input(int argc, char **argv, t_list *stack_a,
 			int flags[BENCH_IDX + 1]);
+int		exec_cmd(char *line, t_list *a, t_list *b);
 
 /* Turk sort (complex) */
 void	assign_index(t_list *stack_a, t_list *stack_b);

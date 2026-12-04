@@ -6,7 +6,7 @@
 /*   By: login1 <login1@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/07 12:00:00 by login1            #+#    #+#             */
-/*   Updated: 2026/12/03 13:09:18 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/12/04 17:34:10 by anarbia          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,7 +44,8 @@ static int	sqrt_int(int n)
 	return (r);
 }
 
-static void	push_window(t_list *stack_a, t_list *stack_b, int window, size_t ops[RRR + 1])
+static void	push_window(t_list *stack_a, t_list *stack_b,
+		int window, size_t ops[RRR + 1])
 {
 	int	i;
 

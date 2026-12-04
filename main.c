@@ -6,7 +6,7 @@
 /*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 09:31:59 by hael-ans          #+#    #+#             */
-/*   Updated: 2026/12/04 09:32:02 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/12/04 18:07:18 by anarbia          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,13 +23,8 @@ int	main(int argc, char **argv)
 	ft_bzero(&stack_a, sizeof(t_list));
 	ft_bzero(&stack_b, sizeof(t_list));
 	ft_bzero(flags, sizeof(flags));
-	if (parse_input(argc, argv, &stack_a, flags) < 0)
-	{
-		ft_lstclear(&stack_a);
-		ft_printf(2, "Error\n");
-		return (1);
-	}
-	if (check_duplicate(&stack_a) == -1)
+	if (parse_input(argc, argv, &stack_a, flags) < 0
+		|| check_duplicate(&stack_a) == -1)
 	{
 		ft_lstclear(&stack_a);
 		ft_printf(2, "Error\n");
@@ -40,4 +35,4 @@ int	main(int argc, char **argv)
 	ft_lstclear(&stack_a);
 	ft_lstclear(&stack_b);
 	return (0);
-} 
+}
