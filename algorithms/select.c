@@ -39,7 +39,7 @@ static float	compute_disorder(t_list *stack_a)
 	return ((float)mistakes / (float)pairs * 100.0f);
 }
 
-int	pick_strategy(int flags[BENCH_IDX + 1], float disorder)
+int	pick_strategy(int flags[COUNT_ONLY_IDX + 1], float disorder)
 {
 	if (flags[SIMPLE_IDX])
 		return (SIMPLE_IDX);
@@ -55,13 +55,15 @@ int	pick_strategy(int flags[BENCH_IDX + 1], float disorder)
 }
 
 void	print_algorithm(t_list *stack_a, t_list *stack_b,
-		int flags[BENCH_IDX + 1])
+		int flags[COUNT_ONLY_IDX + 1])
 {
-	size_t	ops[RRR + 1];
+	size_t	ops[SILENT + 1];
 	float	disorder;
 	int		algo;
 
 	ft_bzero(ops, sizeof(ops));
+	if(flags[COUNT_ONLY_IDX])
+		ops[SILENT] = 1;
 	disorder = compute_disorder(stack_a);
 	algo = pick_strategy(flags, disorder);
 	if (algo == SIMPLE_IDX)
@@ -72,4 +74,6 @@ void	print_algorithm(t_list *stack_a, t_list *stack_b,
 		complex(stack_a, stack_b, ops);
 	if (flags[BENCH_IDX])
 		print_bench(flags, disorder, ops);
+	else if(flags[COUNT_ONLY_IDX])
+		ft_printf(1, "%d\n", count_ops(ops));
 }

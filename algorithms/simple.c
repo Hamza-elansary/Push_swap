@@ -12,7 +12,7 @@
 
 #include "../push_swap.h"
 
-void	simple(t_list *stack_a, t_list *stack_b, size_t ops[RRR + 1])
+void	simple(t_list *stack_a, t_list *stack_b, size_t ops[SILENT + 1])
 {
 	t_node	*min;
 

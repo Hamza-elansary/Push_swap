@@ -16,7 +16,7 @@ int	main(int argc, char **argv)
 {
 	t_list	stack_a;
 	t_list	stack_b;
-	int		flags[BENCH_IDX + 1];
+	int		flags[COUNT_ONLY_IDX + 1];
 
 	if (argc < 2)
 		return (0);

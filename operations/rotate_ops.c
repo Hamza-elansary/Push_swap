@@ -12,30 +12,33 @@
 
 #include "../push_swap.h"
 
-void	rotate_ra(t_list *stack_a, size_t ops[RRR + 1])
+void	rotate_ra(t_list *stack_a, size_t ops[SILENT + 1])
 {
 	if (stack_a->size < 2)
 		return ;
 	stack_rotate(stack_a);
 	ops[RA]++;
+	if(!ops[SILENT])
 	ft_putstr_fd(1, "ra\n");
 }
 
-void	rotate_rb(t_list *stack_b, size_t ops[RRR + 1])
+void	rotate_rb(t_list *stack_b, size_t ops[SILENT + 1])
 {
 	if (stack_b->size < 2)
 		return ;
 	stack_rotate(stack_b);
 	ops[RB]++;
+	if(!ops[SILENT])
 	ft_putstr_fd(1, "rb\n");
 }
 
-void	rotate_rr(t_list *stack_a, t_list *stack_b, size_t ops[RRR + 1])
+void	rotate_rr(t_list *stack_a, t_list *stack_b, size_t ops[SILENT + 1])
 {
 	if (stack_a->size < 2 || stack_b->size < 2)
 		return ;
 	stack_rotate(stack_a);
 	stack_rotate(stack_b);
 	ops[RR]++;
+	if(!ops[SILENT])
 	ft_putstr_fd(1, "rr\n");
 }

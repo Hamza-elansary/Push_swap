@@ -65,7 +65,7 @@ int	rotation_cost(int pos, int size)
 	return (pos - size);
 }
 
-void	rotate_num(int count, t_list *stack, char which, size_t ops[RRR + 1])
+void	rotate_num(int count, t_list *stack, char which, size_t ops[SILENT + 1])
 {
 	while (count > 0)
 	{

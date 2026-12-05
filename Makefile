@@ -2,7 +2,7 @@ NAME        = push_swap
 BONUS_NAME  = checker
 
 CC          = cc
-CFLAGS      = -Wall -Wextra -Werror -g3 -fsanitize=address -fno-omit-frame-pointer
+CFLAGS      = -Wall -Wextra -Werror
 
 PRINTF_DIR  = ft_printf
 PRINTF      = $(PRINTF_DIR)/libftprintf.a

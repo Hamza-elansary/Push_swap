@@ -45,7 +45,7 @@ static int	sqrt_int(int n)
 }
 
 static void	push_window(t_list *stack_a, t_list *stack_b,
-		int window, size_t ops[RRR + 1])
+		int window, size_t ops[SILENT + 1])
 {
 	int	i;
 
@@ -68,7 +68,7 @@ static void	push_window(t_list *stack_a, t_list *stack_b,
 	}
 }
 
-void	medium(t_list *stack_a, t_list *stack_b, size_t ops[RRR + 1])
+void	medium(t_list *stack_a, t_list *stack_b, size_t ops[SILENT + 1])
 {
 	t_node	*max;
 

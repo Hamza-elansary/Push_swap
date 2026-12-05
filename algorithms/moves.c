@@ -13,7 +13,7 @@
 #include "../push_swap.h"
 
 void	execute_rotations(t_list *stack_a, t_list *stack_b, t_node *cheapest,
-			size_t ops[RRR + 1])
+			size_t ops[SILENT + 1])
 {
 	while (cheapest->cost_a > 0 && cheapest->cost_b > 0)
 	{
@@ -30,7 +30,7 @@ void	execute_rotations(t_list *stack_a, t_list *stack_b, t_node *cheapest,
 }
 
 void	execute_moves(t_list *stack_a, t_list *stack_b, t_node *cheapest,
-			size_t ops[RRR + 1])
+			size_t ops[SILENT + 1])
 {
 	execute_rotations(stack_a, stack_b, cheapest, ops);
 	rotate_num(cheapest->cost_a, stack_a, 'a', ops);
@@ -39,7 +39,7 @@ void	execute_moves(t_list *stack_a, t_list *stack_b, t_node *cheapest,
 }
 
 void	execute_moves_b(t_list *stack_a, t_list *stack_b, t_node *cheapest,
-			size_t ops[RRR + 1])
+			size_t ops[SILENT + 1])
 {
 	execute_rotations(stack_a, stack_b, cheapest, ops);
 	rotate_num(cheapest->cost_a, stack_a, 'a', ops);
