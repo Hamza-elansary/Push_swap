@@ -6,10 +6,10 @@
 /*   By: anarbia <anarbia@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 20:40:16 by hael-ans          #+#    #+#             */
-/*   Updated: 2026/12/05 15:47:12 by anarbia          ###   ########.fr       */
+/*   Updated: 2026/12/05 16:03:46 by hael-ans         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
+#include "../push_swap.h"
 
 unsigned int	ft_len_int(unsigned int nbr)
 {

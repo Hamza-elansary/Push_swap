@@ -3,16 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   parse_input.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: anarbia <anarbia@student.42.fr>            +#+  +:+       +#+        */
+/*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/07 12:00:00 by login1            #+#    #+#             */
-/*   Updated: 2026/12/05 15:47:12 by anarbia          ###   ########.fr       */
+/*   Created: 2026/12/05 15:58:34 by hael-ans          #+#    #+#             */
+/*   Updated: 2026/12/05 15:58:57 by hael-ans         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-
-/* tata5od string twal flag o tat checkez 
-m3a flag medifini fil programme twalna*/
+#include "../push_swap.h"
 
 static int	flag_index(const char *str)
 {

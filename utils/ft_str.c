@@ -3,13 +3,12 @@
 /*                                                        :::      ::::::::   */
 /*   ft_str.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: anarbia <anarbia@student.42.fr>            +#+  +:+       +#+        */
+/*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/07 12:00:00 by login1            #+#    #+#             */
-/*   Updated: 2026/12/05 15:47:12 by anarbia          ###   ########.fr       */
+/*   Created: 2026/12/05 16:01:15 by hael-ans          #+#    #+#             */
+/*   Updated: 2026/12/05 16:01:19 by hael-ans         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 #include "../push_swap.h"
 
 int	ft_strcmp(const char *s1, const char *s2)

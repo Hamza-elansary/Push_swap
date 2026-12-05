@@ -6,10 +6,10 @@
 /*   By: anarbia <anarbia@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 17:57:03 by anarbia           #+#    #+#             */
-/*   Updated: 2026/12/05 15:47:12 by anarbia          ###   ########.fr       */
+/*   Updated: 2026/12/05 16:03:16 by hael-ans         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
+#include "../push_swap.h"
 
 static void	do_swap(t_list *l)
 {

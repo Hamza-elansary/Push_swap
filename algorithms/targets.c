@@ -3,15 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   targets.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: anarbia <anarbia@student.42.fr>            +#+  +:+       +#+        */
+/*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/07 12:00:00 by login1            #+#    #+#             */
-/*   Updated: 2026/12/05 15:47:12 by anarbia          ###   ########.fr       */
+/*   Created: 2026/12/05 15:55:50 by hael-ans          #+#    #+#             */
+/*   Updated: 2026/12/05 16:02:41 by hael-ans         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 #include "../push_swap.h"
-/*return the best cost of element*/
+
 t_node	*find_cheapest(t_list *list)
 {
 	t_node	*cur;
@@ -60,7 +59,6 @@ t_node	*find_next_smaller(t_list *stack_b, int num)
 	return (best);
 }
 
-/*tat9aleb fi asgaar ra9m fi stack*/
 void	find_target(t_list *stack_a, t_list *stack_b)
 {
 	t_node	*cur;
@@ -77,7 +75,6 @@ void	find_target(t_list *stack_a, t_list *stack_b)
 	}
 }
 
-/*closset bigger number*/
 void	find_target_b_to_a(t_list *stack_b, t_list *stack_a)
 {
 	t_node	*cur;

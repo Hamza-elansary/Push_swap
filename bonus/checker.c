@@ -6,10 +6,10 @@
 /*   By: anarbia <anarbia@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 19:09:38 by anarbia           #+#    #+#             */
-/*   Updated: 2026/12/05 15:47:12 by anarbia          ###   ########.fr       */
+/*   Updated: 2026/12/05 16:02:57 by hael-ans         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
+#include "../push_swap.h"
 
 static int	read_cmd(char buf[6])
 {
