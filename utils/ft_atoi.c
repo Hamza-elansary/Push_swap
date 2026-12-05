@@ -3,13 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_atoi.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: anarbia <anarbia@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/19 09:50:55 by hael-ans          #+#    #+#             */
-/*   Updated: 2026/12/04 17:32:25 by anarbia          ###   ########.fr       */
+/*   Updated: 2026/12/05 15:47:12 by anarbia          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include "../push_swap.h"
+
 
 int	check(const char *str)
 {

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   algo_utils.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: login1 <login1@student.42.fr>              +#+  +:+       +#+        */
+/*   By: anarbia <anarbia@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/07 12:00:00 by login1            #+#    #+#             */
-/*   Updated: 2026/11/07 12:00:00 by login1           ###   ########.fr       */
+/*   Updated: 2026/12/05 15:47:12 by anarbia          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -65,7 +65,7 @@ int	rotation_cost(int pos, int size)
 	return (pos - size);
 }
 
-void	rotate_num(int count, t_list *stack, char which, size_t ops[SILENT + 1])
+void	rotate_num(int count, t_list *stack, char which, size_t ops[RRR + 1])
 {
 	while (count > 0)
 	{

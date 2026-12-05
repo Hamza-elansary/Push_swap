@@ -3,13 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_putpoint.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: anarbia <anarbia@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 20:26:54 by hael-ans          #+#    #+#             */
-/*   Updated: 2026/11/29 00:06:25 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/12/05 15:47:12 by anarbia          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include "ft_printf.h"
+
 
 int	ft_putpoint(int fd, void *nb)
 {

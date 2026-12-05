@@ -3,13 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   checker_util.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: anarbia <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: anarbia <anarbia@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 17:57:03 by anarbia           #+#    #+#             */
-/*   Updated: 2026/12/04 18:21:52 by anarbia          ###   ########.fr       */
+/*   Updated: 2026/12/05 15:47:12 by anarbia          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include "../push_swap.h"
+
 
 static void	do_swap(t_list *l)
 {

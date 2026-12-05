@@ -3,13 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   parse_input.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: login1 <login1@student.42.fr>              +#+  +:+       +#+        */
+/*   By: anarbia <anarbia@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/07 12:00:00 by login1            #+#    #+#             */
-/*   Updated: 2026/12/04 17:28:58 by anarbia          ###   ########.fr       */
+/*   Updated: 2026/12/05 15:47:12 by anarbia          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include "../push_swap.h"
+
 
 /* tata5od string twal flag o tat checkez 
 m3a flag medifini fil programme twalna*/
@@ -26,13 +26,11 @@ static int	flag_index(const char *str)
 		return (ADAPTIVE_IDX);
 	if (!ft_strcmp(str, BENCH_FLAG))
 		return (BENCH_IDX);
-	if (!ft_strcmp(str, COUNT_ONLY_FLAG))
-		return (COUNT_ONLY_IDX);	
 	return (-1);
 }
 
 /*vérifier wach tactiver le flag*/
-static int	parse_flag(const char *str, int flags[COUNT_ONLY_IDX + 1])
+static int	parse_flag(const char *str, int flags[BENCH_IDX + 1])
 {
 	int	idx;
 	int	i;
@@ -41,7 +39,7 @@ static int	parse_flag(const char *str, int flags[COUNT_ONLY_IDX + 1])
 	if (idx < 0)
 		return (-1);
 	i = 0;
-	while (idx != BENCH_IDX && i < COUNT_ONLY_IDX)
+	while (idx != BENCH_IDX && i < BENCH_IDX)
 	{
 		if (flags[i] != 0 && i != idx)
 			return (-1);
@@ -80,7 +78,7 @@ static int	add_arg(t_list *stack_a, const char *arg)
 
 /* ta dour 3la arguments kamlin min 1 tal (ac - 1) */
 int	parse_input(int argc, char **argv, t_list *stack_a,
-		int flags[COUNT_ONLY_IDX + 1])
+		int flags[BENCH_IDX + 1])
 {
 	int	i;
 

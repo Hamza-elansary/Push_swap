@@ -3,13 +3,13 @@
 /*                                                        :::      ::::::::   */
 /*   ft_puthex_lo.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: hael-ans <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: anarbia <anarbia@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 21:31:17 by hael-ans          #+#    #+#             */
-/*   Updated: 2026/11/28 23:53:36 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/12/05 15:47:12 by anarbia          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include "ft_printf.h"
+
 
 int	ft_puthex(int fd, unsigned long nb)
 {

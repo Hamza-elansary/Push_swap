@@ -3,17 +3,17 @@
 /*                                                        :::      ::::::::   */
 /*   moves.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: login1 <login1@student.42.fr>              +#+  +:+       +#+        */
+/*   By: anarbia <anarbia@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/07 12:00:00 by login1            #+#    #+#             */
-/*   Updated: 2026/12/03 13:25:45 by hael-ans         ###   ########.fr       */
+/*   Updated: 2026/12/05 15:47:12 by anarbia          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
 void	execute_rotations(t_list *stack_a, t_list *stack_b, t_node *cheapest,
-			size_t ops[SILENT + 1])
+			size_t ops[RRR + 1])
 {
 	while (cheapest->cost_a > 0 && cheapest->cost_b > 0)
 	{
@@ -30,7 +30,7 @@ void	execute_rotations(t_list *stack_a, t_list *stack_b, t_node *cheapest,
 }
 
 void	execute_moves(t_list *stack_a, t_list *stack_b, t_node *cheapest,
-			size_t ops[SILENT + 1])
+			size_t ops[RRR + 1])
 {
 	execute_rotations(stack_a, stack_b, cheapest, ops);
 	rotate_num(cheapest->cost_a, stack_a, 'a', ops);
@@ -39,7 +39,7 @@ void	execute_moves(t_list *stack_a, t_list *stack_b, t_node *cheapest,
 }
 
 void	execute_moves_b(t_list *stack_a, t_list *stack_b, t_node *cheapest,
-			size_t ops[SILENT + 1])
+			size_t ops[RRR + 1])
 {
 	execute_rotations(stack_a, stack_b, cheapest, ops);
 	rotate_num(cheapest->cost_a, stack_a, 'a', ops);

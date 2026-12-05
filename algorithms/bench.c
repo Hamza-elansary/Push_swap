@@ -3,23 +3,23 @@
 /*                                                        :::      ::::::::   */
 /*   bench.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: anarbia <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: anarbia <anarbia@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 17:41:09 by anarbia           #+#    #+#             */
-/*   Updated: 2026/12/04 18:30:34 by anarbia          ###   ########.fr       */
+/*   Updated: 2026/12/05 15:47:12 by anarbia          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-size_t	count_ops(size_t ops[SILENT + 1])
+size_t	count_ops(size_t ops[RRR + 1])
 {
 	size_t	count;
 	size_t	i;
 
 	count = 0;
 	i = 0;
-	while (i < SILENT)
+	while (i <= RRR)
 	{
 		count += ops[i];
 		i++;
@@ -38,7 +38,7 @@ static void	init_names(char **flag, char **strategy)
 	strategy[2] = "O(n log n)";
 }
 
-static int	get_strategy(int flags[COUNT_ONLY_IDX + 1],
+static int	get_strategy(int flags[BENCH_IDX + 1],
 		float disorder, int *strate)
 {
 	if (flags[SIMPLE_IDX])
@@ -56,7 +56,7 @@ static int	get_strategy(int flags[COUNT_ONLY_IDX + 1],
 	return (3);
 }
 
-static void	print_ops(size_t ops[SILENT + 1])
+static void	print_ops(size_t ops[RRR + 1])
 {
 	ft_printf(2, "[bench] sa: %d sb: %d ss: %d "
 		"pa: %d pb: %d\n",
@@ -67,8 +67,8 @@ static void	print_ops(size_t ops[SILENT + 1])
 		(int)ops[10]);
 }
 
-void	print_bench(int flags[COUNT_ONLY_IDX + 1],
-		float disorder, size_t ops[SILENT + 1])
+void	print_bench(int flags[BENCH_IDX + 1],
+		float disorder, size_t ops[RRR + 1])
 {
 	char	*flag[4];
 	char	*strategy[3];
